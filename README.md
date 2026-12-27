@@ -2,44 +2,61 @@
 
 **Software developer · Frontend, developer tools, and the APIs behind them**
 
-I build interfaces for systems that are hard to see from the outside. That could mean a dashboard that tells you when a transaction estimate is too uncertain, or a testing tool that explains how a successful-looking export can quietly lose data. I’m comfortable tracing those problems from the browser down to the API, storage, or tests.
+I build interfaces that make infrastructure easier to understand and use. My favorite problems sit between the UI and the system underneath it: a dashboard that needs to explain an uncertain estimate, an export that looks complete but isn’t, or a payment status that needs real evidence before it says “paid.”
 
-[Find me on X · @hicksonbuilds](https://x.com/hicksonbuilds)
+I’ve taken projects from the first prototype through the API, data model, tests, and deployment. I care about what someone can do with the result: try it themselves, reproduce a failure, and understand what the software knows.
 
-## Featured projects
-
-### 200ish · RPC failure testing
-
-**[Try the playground](https://200ish.vercel.app/playground)** · [Source](https://github.com/hicksonhaziel/200ish)
-
-[![200ish Playground showing a simulated page-three RPC failure and an export with 8,000 unique accounts out of 10,000 rows](https://raw.githubusercontent.com/hicksonhaziel/200ish/7e2ff4678404536cca592c9c6484aad9b14a06d7/docs/images/playground.png)](https://200ish.vercel.app/playground)
-
-I built 200ish so developers can reproduce an interrupted Solami RPC scan without an API key, inspect where retry logic went wrong, and take a runnable regression test back to their own code. The demo shows why checking a row count alone can miss 2,000 omitted accounts.
-
-**Built with:** React, TypeScript, Tailwind CSS, Node.js, Playwright
-
-### Alight · Solana transaction-landing workbench
-
-**1st place, Solami × Superteam live-data track** · [Source](https://github.com/hicksonhaziel/Alight) · [Video demo](https://youtu.be/-jXC9uEXAwE)
-
-[![Alight Workbench showing the Solana network overview, landing curves, and live evidence status](https://raw.githubusercontent.com/hicksonhaziel/Alight/main/docs/images/workbench-live.png)](https://youtu.be/-jXC9uEXAwE)
-
-Alight uses Solami Beam, RPC, and live observations to estimate whether a transaction will land within a chosen number of slots. The workbench surfaces sample size, freshness, and uncertainty so an estimate never looks more reliable than the data behind it.
-
-**Built with:** React, TypeScript, Rust, SQLite, Solami
-
-## More work
-
-| Project | What I built |
-| :--- | :--- |
-| **[Xandria](https://github.com/hicksonhaziel/xandria)** · [Live dashboard](https://xandria-eight.vercel.app/) | A Next.js dashboard for Xandeum operators with filterable node tables, historical charts, and an interactive 3D topology. **3rd place, Xandeum pNode Analytics bounty.** |
-| **[Hasp](https://github.com/hicksonhaziel/Hasp)** · [Video demo](https://youtu.be/6YDOnkwzcDA) | On a two-person team, I built the application and Nervos Fiber integration for workshop booking, waitlists, optional seat deposits, and mobile QR check-in. |
+[Follow my builds on X](https://x.com/hicksonbuilds) · [Superteam Earn profile](https://superteam.fun/earn/t/hickson)
 
 ## Languages & tools
 
-| Area | What I use |
-| :--- | :--- |
-| **Languages** | TypeScript, JavaScript, Rust, SQL |
-| **Frontend** | React, Next.js, Tailwind CSS, Recharts, Three.js |
-| **Backend & data** | Node.js, REST APIs, WebSockets, PostgreSQL, SQLite, Redis |
-| **Testing & delivery** | Playwright, Node.js test runner, Docker, GitHub Actions, Vercel |
+**Languages**  
+![TypeScript](https://img.shields.io/badge/TypeScript-263248?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-263248?style=flat-square&logo=javascript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-263248?style=flat-square&logo=rust&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-263248?style=flat-square&logo=postgresql&logoColor=white)
+
+**Frontend**  
+![React](https://img.shields.io/badge/React-263248?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-263248?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-263248?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend & data**  
+![Node.js](https://img.shields.io/badge/Node.js-263248?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-263248?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-263248?style=flat-square&logo=redis&logoColor=white)
+
+**Testing & delivery**  
+![Playwright](https://img.shields.io/badge/Playwright-263248?style=flat-square&logo=playwright&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-263248?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-263248?style=flat-square&logo=githubactions&logoColor=white)
+
+## Featured work
+
+### [200ish](https://github.com/hicksonhaziel/200ish) · RPC failure testing
+
+I built 200ish to reproduce failures that are easy to miss when pulling paginated data. The browser playground simulates a Solami RPC rate limit midway through a scan, then lets you inspect how different retry strategies change the export. In one example, the file has 10,000 rows but only 8,000 unique account IDs.
+
+The web demo requires no API key. There’s also an npm package and a downloadable Node.js regression test you can adapt to verify the IDs your exporter actually wrote to disk.
+
+[Try the playground](https://200ish.vercel.app/playground) · [Read the source](https://github.com/hicksonhaziel/200ish)
+
+### [Alight](https://github.com/hicksonhaziel/Alight) · Solana transaction landing
+
+**1st place, Solami × Superteam live-data track**
+
+Alight compares how often test transactions sent through Solami Beam and RPC land within a deadline. I built a React workbench that shows the estimate alongside sample size, data freshness, and uncertainty. When the data is too sparse or stale, it tells you that instead of presenting a confident number.
+
+Alight also lets you save a forecast before testing it against fresh transactions, so the outcome can be checked against what the system actually predicted.
+
+[Watch the demo](https://youtu.be/-jXC9uEXAwE) · [Read the source](https://github.com/hicksonhaziel/Alight)
+
+### [Xandria](https://github.com/hicksonhaziel/xandria) · Network analytics
+
+**3rd place, Xandeum pNode Analytics bounty**
+
+Xandria is a dashboard for monitoring Xandeum storage nodes. I built searchable, sortable node tables, historical charts, and a 3D topology view so operators can start with the network overview and drill into an individual node. Behind the UI, scheduled updates and cached data keep the dashboard from having to fetch everything from scratch on every visit.
+
+[Open the dashboard](https://xandria-eight.vercel.app/) · [Read the source](https://github.com/hicksonhaziel/xandria)
+
+## Other things I’ve shipped
+
+- **[Hasp](https://github.com/hicksonhaziel/Hasp)** · Workshop registration, waitlists, and mobile QR check-in. On a two-person team, I built the application and integrated Nervos Fiber for optional seat deposits. [See the testnet walkthrough](https://youtu.be/6YDOnkwzcDA).
+- **[Recebi](https://github.com/hicksonhaziel/Recebi)** · A Rust-based Solana payment verifier that watches invoices and checks finalized transfer evidence before marking them paid. It does not hold signing keys or move funds.
+
+## How I build
+
+- **Make the state obvious.** Loading, stale data, and unverified results should look different from success.
+- **Test the failure path.** A demo shows the flow; a repeatable test shows what happens when it breaks.
+- **Give people a way to check the work.** I try to ship a working demo, a reproducible example, or documentation that explains the tradeoffs.
