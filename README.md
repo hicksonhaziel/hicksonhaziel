@@ -10,17 +10,12 @@ I’ve taken projects from the first prototype through the API, data model, test
 
 ## Languages & tools
 
-**Languages**  
-![TypeScript](https://img.shields.io/badge/TypeScript-263248?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-263248?style=flat-square&logo=javascript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-263248?style=flat-square&logo=rust&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-263248?style=flat-square&logo=postgresql&logoColor=white)
-
-**Frontend**  
-![React](https://img.shields.io/badge/React-263248?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-263248?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-263248?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend & data**  
-![Node.js](https://img.shields.io/badge/Node.js-263248?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-263248?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-263248?style=flat-square&logo=redis&logoColor=white)
-
-**Testing & delivery**  
-![Playwright](https://img.shields.io/badge/Playwright-263248?style=flat-square&logo=playwright&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-263248?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-263248?style=flat-square&logo=githubactions&logoColor=white)
+| Area | Stack | |
+| :--- | :--- | :--- |
+| Languages | <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/typescript/typescript-original.svg" width="25" height="25" alt="TypeScript" title="TypeScript" /> <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/javascript/javascript-original.svg" width="25" height="25" alt="JavaScript" title="JavaScript" /> <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/rust/rust-original.svg" width="25" height="25" alt="Rust" title="Rust" /> | TypeScript, JavaScript, Rust, SQL |
+| Frontend | <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/react/react-original.svg" width="25" height="25" alt="React" title="React" /> <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/nextjs/nextjs-original.svg" width="25" height="25" alt="Next.js" title="Next.js" /> <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/tailwindcss/tailwindcss-original.svg" width="25" height="25" alt="Tailwind CSS" title="Tailwind CSS" /> | React, Next.js, Tailwind CSS |
+| Backend & data | <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/nodejs/nodejs-original.svg" width="25" height="25" alt="Node.js" title="Node.js" /> <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/postgresql/postgresql-original.svg" width="25" height="25" alt="PostgreSQL" title="PostgreSQL" /> <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/redis/redis-original.svg" width="25" height="25" alt="Redis" title="Redis" /> | Node.js, PostgreSQL, Redis |
+| Testing & delivery | <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/playwright/playwright-original.svg" width="25" height="25" alt="Playwright" title="Playwright" /> <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/docker/docker-original.svg" width="25" height="25" alt="Docker" title="Docker" /> <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/githubactions/githubactions-original.svg" width="25" height="25" alt="GitHub Actions" title="GitHub Actions" /> | Playwright, Docker, GitHub Actions |
 
 ## Featured work
 
